@@ -1,9 +1,9 @@
 <!-- PROFILE HEADER -->
-<h1 align="center">Hi 👋, I'm YOUR_NAME</h1>
-<h3 align="center">🚀 Passionate Developer | 💻 YOUR_SPECIALTY | 🌍 YOUR_COUNTRY</h3>
+<h1 align="center">Hi 👋, I'm the godly beaver</h1>
+<h3 align="center">🚀 Passionate Developer | 💻 STILL LEARNING | 🌍 FINLAND</h3>
 
 <p align="center">
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExY2x2aGQ1YzVtZnN5M3E5Z2p4Y2Jyb2o3dTRiNnNqaTZ1eXh1b2JpbiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/13HgwGsXF0aiGY/giphy.gif" width="300">
+  <img src="https://subjecttoclimate.nyc3.digitaloceanspaces.com/news/170781/s3-(25).gif" width="500">
 </p>
 
 ---
